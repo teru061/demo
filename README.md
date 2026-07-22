@@ -1,6 +1,8 @@
 # bnuuy
 
+me when there is a small rabbit!
 
+This piece of code was used to analyze rabbit adoption data available from the BC SPCA. 
 
 
 
